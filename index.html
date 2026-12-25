@@ -18,7 +18,16 @@
 
     const PUBLIC_CONFIG_STORAGE_KEY = 'ignis_wina_public_cloud_config_v1';
     const appId = typeof __app_id !== 'undefined' && __app_id ? __app_id : 'ignis-wina-public';
-
+const __firebase_config = {
+  apiKey: "AIzaSyBAjXhec3SGV33z_ajlON32D1xh2e-W6wY",
+  authDomain: "igniswina.firebaseapp.com",
+  projectId: "igniswina",
+  storageBucket: "igniswina.firebasestorage.app",
+  messagingSenderId: "755066247738",
+  appId: "1:755066247738:web:540832dec09659a0637303",
+  measurementId: "G-99D9974L42"
+};
+    
     function resolveCloudConfig() {
       if (typeof __firebase_config !== 'undefined' && __firebase_config) {
         try {
